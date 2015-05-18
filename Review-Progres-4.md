@@ -9,7 +9,7 @@ NAMA ANGGOTA : <br>
 1.	Bayu Firmansyah (140)<br>
 2.	Ali Akbar F. (166)<br>
 3.	Muhammad Krisna Siswantoro<br>
-LINK GITHUB	: https://github.com/TugasBesar/TB<br>
+LINK GITHUB	: https://github.com/BayuFirmansyah/TugasBesar/tree/TB/src<br>
 PROGRES KE	: 4<br>
 TOPIK	: class interface<br>
 <table width="500" border="2" cellpadding="2">
@@ -44,7 +44,7 @@ NAMA ANGGOTA : <br>
 1.	Bayu Firmansyah (140)<br>
 2.	Ali Akbar F. (166)<br>
 3.	Muhammad Krisna Siswantoro<br>
-LINK GITHUB	: https://github.com/TugasBesar/TB<br>
+LINK GITHUB	: https://github.com/BayuFirmansyah/TugasBesar/tree/TB/src<br>
 PROGRES KE	: 4<br>
 TOPIK	: class interface<br>
 <table width="500" border="2" cellpadding="2">
@@ -79,7 +79,7 @@ NAMA ANGGOTA : <br>
 1.	Bayu Firmansyah (140)<br>
 2.	Ali Akbar F. (166)<br>
 3.	Muhammad Krisna Siswantoro<br>
-LINK GITHUB	: https://github.com/TugasBesar/TB<br>
+LINK GITHUB	: https://github.com/BayuFirmansyah/TugasBesar/tree/TB/src<br>
 PROGRES KE	: 4<br>
 TOPIK	: class interface<br>
 <table width="500" border="2" cellpadding="2">
